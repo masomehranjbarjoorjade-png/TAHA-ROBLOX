@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#110828"/><stop offset="1" stop-color="#24105b"/></linearGradient>
+ <linearGradient id="cube" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1a1"/><stop offset="1" stop-color="#f2a52d"/></linearGradient>
+ <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#43dfff"/><stop offset="1" stop-color="#4165dc"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="512" height="512" rx="100" fill="url(#bg)"/>
+<rect x="18" y="18" width="476" height="476" rx="84" fill="none" stroke="#9e62ff" stroke-width="7"/>
+<g opacity=".7" fill="#6c45bd"><path d="M56 374h400v46H56z"/><path d="M70 329h90v45H70zM350 285h92v89h-92zM111 272h55v57h-55z"/></g>
+<g stroke="#c1a0ff" stroke-width="5" filter="url(#glow)">
+ <path d="M78 246 112 226l34 20v40l-34 20-34-20z" fill="#5635a6"/>
+ <path d="M365 184 401 163l36 21v42l-36 21-36-21z" fill="#6e48bd"/>
+</g>
+<g filter="url(#glow)">
+ <path d="M193 172 256 137l63 35v74l-63 37-63-37z" fill="url(#cube)" stroke="#fff0b4" stroke-width="7"/>
+ <path d="M193 172 256 208l63-36M256 208v75" fill="none" stroke="#bd741c" stroke-width="5"/>
+ <path d="M174 280 256 247l82 33v102l-82 40-82-40z" fill="url(#shirt)" stroke="#a9f6ff" stroke-width="7"/>
+ <path d="M174 294 113 323v86l61 20M338 294l61 29v86l-61 20" fill="#2f46ac" stroke="#9cecff" stroke-width="6"/>
+ <path d="M208 408v55h-48v-55M304 408v55h48v-55" fill="#202c70" stroke="#9cecff" stroke-width="6"/>
+</g>
+<g fill="#40220e"><circle cx="235" cy="193" r="7"/><circle cx="277" cy="193" r="7"/></g>
+<path d="M239 222q17 13 34 0" fill="none" stroke="#9a4e19" stroke-width="6" stroke-linecap="round"/>
+<text x="256" y="486" text-anchor="middle" fill="#f3dcff" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="4">TAHA ROBLOX</text>
+</svg>
