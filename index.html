@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080611">
+<meta name="application-name" content="TAHA ROBLOX PROFILE">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon-192.svg">
 <meta name="description" content="صفحه شخصی TahaMousavi56 برای پیدا کردن پروفایل Roblox و ارسال درخواست دوستی.">
 <title>TAHA ROBLOX PROFILE</title>
 <style>
@@ -95,6 +99,14 @@ copyBtn.addEventListener('click',async()=>{
   toast.textContent='نام کاربری کپی شد ✓';copyBtn.textContent='کپی شد ✓';
  }catch(error){toast.textContent='نام کاربری: '+value;}
 });
+</script>
+<script id="pwa-register">
+if("serviceWorker" in navigator){
+ window.addEventListener("load",function(){
+  navigator.serviceWorker.register("./service-worker.js",{scope:"./"})
+   .catch(function(error){console.warn("Roblox PWA:",error);});
+ });
+}
 </script>
 </body>
 </html>
